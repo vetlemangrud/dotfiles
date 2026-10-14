@@ -121,3 +121,5 @@ export PATH="$HOME/.tfenv/bin:$PATH"
 
 # odin
 export PATH="/usr/share/odin:$PATH"
+
+export PATH="$HOME/.local/bin:$PATH"
