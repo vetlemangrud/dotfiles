@@ -31,7 +31,3 @@ bind yy clipboard yank
 
 " give native find back
 unbind <C-f>
-
-" --- sites where tridactyl must stay out of the way ---
-blacklistadd mail.google.com
-blacklistadd app.slack.com
